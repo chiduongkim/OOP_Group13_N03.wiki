@@ -23,7 +23,8 @@ Yêu cầu
 ![Ảnh chụp màn hình 2024-09-20 122152](https://github.com/user-attachments/assets/37be4a09-b3f4-4a0b-a19c-227b63d888f8)
 ##  1.3. UML Sequence Diagram 
 ![Ảnh chụp màn hình 2024-09-20 123400](https://github.com/user-attachments/assets/fcc6425b-c472-4537-9ad4-1aa468d021f9)
-![1726811802459](https://github.com/user-attachments/assets/3ac3e189-0c38-4c46-8d9f-c377e6594f08)
+1.4 UML activity diagram
+![1726811802459](https://github.com/user-attachments/assets/2dd13a55-2a80-4b2c-945f-2ab18e16b79a)
 
 
 
