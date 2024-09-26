@@ -20,7 +20,8 @@ Yêu cầu
 ##  1.1 UML Class Diagram 
 ![370126551-287aec21-1d24-4acd-a121-a0bcf86d9b3a](https://github.com/user-attachments/assets/355c9515-cf8e-4257-9ba8-c13a9c4cc708)
 ##  1.2 UML Use Case Diagram
-![Ảnh chụp màn hình 2024-09-20 122152](https://github.com/user-attachments/assets/37be4a09-b3f4-4a0b-a19c-227b63d888f8)
+![1727325062078](https://github.com/user-attachments/assets/631c4624-928d-4aaa-b73f-cbed9a0eebf5)
+
 ##  1.3. UML Sequence Diagram 
 ![1727316197492](https://github.com/user-attachments/assets/112fa31d-24ac-4883-a352-4ee86eae5641)
 ## 1.4 UML Sequence Diagram 
