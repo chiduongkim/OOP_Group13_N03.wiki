@@ -18,13 +18,15 @@ Yêu cầu
 - Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn như ArrayList, LinkedList, Map, ….
 # 1.Sơ đồ khối yêu cầu
 ##  1.1 UML Class Diagram 
-![Ảnh chụp màn hình 2024-09-20 122132](https://github.com/user-attachments/assets/65abc183-6bb8-4f18-a269-a7fe7c7fd90c)
+![370126551-287aec21-1d24-4acd-a121-a0bcf86d9b3a](https://github.com/user-attachments/assets/355c9515-cf8e-4257-9ba8-c13a9c4cc708)
 ##  1.2 UML Use Case Diagram
 ![Ảnh chụp màn hình 2024-09-20 122152](https://github.com/user-attachments/assets/37be4a09-b3f4-4a0b-a19c-227b63d888f8)
 ##  1.3. UML Sequence Diagram 
-![Ảnh chụp màn hình 2024-09-20 123400](https://github.com/user-attachments/assets/fcc6425b-c472-4537-9ad4-1aa468d021f9)
-## 1.4 UML activity diagram
-![1726811802459](https://github.com/user-attachments/assets/2dd13a55-2a80-4b2c-945f-2ab18e16b79a)
+![1727316197492](https://github.com/user-attachments/assets/112fa31d-24ac-4883-a352-4ee86eae5641)
+## 1.4 UML Sequence Diagram 
+![1727316192205](https://github.com/user-attachments/assets/a2da1d79-425a-41a0-96ac-09820cbe43fe)
+
+
 
 
 
