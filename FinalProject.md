@@ -2,9 +2,9 @@
 Thành viên
 1. Dương Kim Chi MSV: 23010831
 2. Nguyễn Danh Quang MSV:23010230
-# BÀi tập lớn: Bài 6
-Nội Dung: 
-##Xây dựng ứng dụng quản lí bán hàng 
+# Bài tập lớn: Bài 6
+# Nội Dung: 
+## Xây dựng ứng dụng quản lí bán hàng 
 Yêu cầu 
 - Giao diện cửa sổ JavaFX.
 - Có chức năng quản lý sản phẩm (mã, tên, giá, …).
@@ -26,12 +26,10 @@ Yêu cầu
 ![1727316197492](https://github.com/user-attachments/assets/112fa31d-24ac-4883-a352-4ee86eae5641)
 ## 1.4 UML Sequence Diagram 
 ![1727316192205](https://github.com/user-attachments/assets/a2da1d79-425a-41a0-96ac-09820cbe43fe)
-## 2
+## 2. Giao diện ban đầu của dự án
 
 ![Ảnh chụp màn hình 2024-09-28 194444](https://github.com/user-attachments/assets/3d515a88-32cd-409b-9d1e-3ca5c5d252e0)
-## 3
 
-![Ảnh chụp màn hình 2024-10-03 180723](https://github.com/user-attachments/assets/e423e8ef-f44d-4266-a138-61f8279c8608)
 
 
 
