@@ -3,8 +3,7 @@ Thành viên
 1. Dương Kim Chi MSV: 23010831
 2. Nguyễn Danh Quang MSV:23010230
 # Bài tập lớn: Bài 6
-# Nội Dung: 
-## Xây dựng ứng dụng quản lí bán hàng 
+# Nội Dung: Xây dựng ứng dụng quản lí bán hàng 
 Yêu cầu 
 - Giao diện cửa sổ JavaFX.
 - Có chức năng quản lý sản phẩm (mã, tên, giá, …).
