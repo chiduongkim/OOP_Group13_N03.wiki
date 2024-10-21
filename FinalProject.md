@@ -26,7 +26,7 @@ Yêu cầu
 ![1727316197492](https://github.com/user-attachments/assets/112fa31d-24ac-4883-a352-4ee86eae5641)
 ## 1.4 UML Sequence Diagram 
 ![1727316192205](https://github.com/user-attachments/assets/a2da1d79-425a-41a0-96ac-09820cbe43fe)
-## 2. Giao diện ban đầu của dự án
+# 2. Giao diện ban đầu của dự án
 
 ![Ảnh chụp màn hình 2024-09-28 194444](https://github.com/user-attachments/assets/3d515a88-32cd-409b-9d1e-3ca5c5d252e0)
 
