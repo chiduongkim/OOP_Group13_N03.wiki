@@ -28,7 +28,8 @@ Yêu cầu
 # 2. Giao diện ban đầu của dự án
 
 ![Ảnh chụp màn hình 2024-09-28 194444](https://github.com/user-attachments/assets/3d515a88-32cd-409b-9d1e-3ca5c5d252e0)
-
+# 3. Video dự án
+https://youtu.be/9yHQKt1_uns
 
 
 
